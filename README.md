@@ -62,6 +62,8 @@
 
 ## 호스팅
 
+`index.html`은 CSS·JS 파일을 `style.css?v=21`처럼 버전 번호를 붙여 불러와요. CSS나 JS를 고치면 이 숫자를 올려야 브라우저가 예전 파일을 쓰지 않아요.
+
 폴더의 파일을 모두 같은 위치에 올리면 돼요. 정적 사이트를 받는 곳이면 어디든 쓸 수 있어요.
 
 - **GitHub Pages**: 저장소 Settings → Pages → Branch를 `main` / `(root)`로 설정

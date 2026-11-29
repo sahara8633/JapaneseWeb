@@ -310,3 +310,14 @@ body[data-view=records] .subTabs,body[data-view=admin] .subTabs,body[data-view=s
 /* 움직임 줄이기 설정 */
 :root[data-motion=reduce] *,:root[data-motion=reduce] *::before,:root[data-motion=reduce] *::after{transition:none!important;animation:none!important}
 @media(max-width:760px){.setGrid{grid-template-columns:minmax(0,1fr)}.setRow .sw{width:100%}}
+/* 폰: 제목을 줄이고 로그인·로그아웃을 제목 오른쪽 같은 줄에 둬요 (이름은 숨기고 사진만) */
+@media(max-width:560px){
+ .head{flex-wrap:nowrap;align-items:center;gap:10px}
+ h1{font-size:clamp(20px,6.4vw,26px);white-space:nowrap}
+ .tools{flex:none;margin-left:auto}
+ .me #meName{display:none}
+ .me{padding:3px 3px 3px 3px;gap:4px}
+ .me i{width:28px;height:28px}
+ .acctBtn{min-height:36px;padding:0 12px;font-size:13px}
+ .acctBtn.ghost{padding:0 8px}
+}
